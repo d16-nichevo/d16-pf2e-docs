@@ -1,6 +1,10 @@
 # Macros
 
-Scroll up, or visit the macros directory, to browse the collection of macros.
+Scroll up 👆 to see the collection of macros. Click on each to see more.
+
+(If you can't see any macros, browse to the right place by [clicking here](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/macros).)
+
+You can also browse by screenshots if you scroll down further below. 👇
 
 # Using a Macro
 
@@ -24,3 +28,5 @@ Full instructions can be found [here](https://foundryvtt.com/article/macros/#cre
 # Macro Screenshots
 
 Some of these macros are easier to understand with visuals. See screenshots for some of them below. Click the screenshot to go to the macro in question.
+
+[![folder-popup](screenshots/folder-popup.png)](folder-popup.js)
