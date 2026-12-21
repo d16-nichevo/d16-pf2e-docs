@@ -9,4 +9,4 @@ Scroll up 👆 to see the directories. Click on each to see more.
 
 You can also browse using this list. 👇
 
-* [Macros](https://foundryvtt.com/article/macros/#creating-and-editing-macros)
+* [Macros](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/macros#macros)
