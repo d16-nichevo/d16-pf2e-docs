@@ -1,4 +1,4 @@
-[🔙 Back to Main Page](https://github.com/d16-nichevo/d16-pf2e-docs)
+[🔙 Back to Main Page](https://github.com/d16-nichevo/d16-pf2e-docs#foundry-resources-for-pf2e)
 
 # Recommended Modules
 
