@@ -30,6 +30,9 @@ Inline rolls are bits of text that turn into clickable buttons. These can be in 
 | Damage with Bleed  | <kbd>🎲(1d8 + 4) slashing + 1d4 bleed</kbd> | `@Damage[(1d8+4)[slashing],(1d4)[bleed]]`
 | Damage with Other Persistent  | <kbd>🎲8d6 fire + 1d6 persistent fire</kbd> | `@Damage[(8d6)[fire],(1d6)[persistent,fire]]`
 | Healing | <kbd>🎲4d8 + 32 healing</kbd> | `@Damage[(4d8+32)[healing]]`
+| ⚠️ Emanation | <kbd>⭕30-foot emanation</kbd> | `@Template[type:emanation\|distance:30]`
 | Cone | <kbd>📐60-foot cone</kbd> | `@Template[type:cone\|distance:60]`
 | Line | <kbd>📏120-foot line</kbd> | `@Template[type:line\|distance:120]`
 | Wide Line (or Rectangle) | <kbd>📏30-foot line</kbd> | `@Template[type:line\|distance:30\|width:30]`
+
+⚠️ Items marked with this symbol don't seem to be working in Foundry at the time of writing.
