@@ -10,7 +10,11 @@ Scroll up 👆 to see the collection of JSON files.
 
 Foundry allows you to import JSON files as scenes, actors, items, journals, and more. This section contains a selection of those.
 
-I mostly use this feature for commonly-reused things that aren't part of the default PF2e system. For example:
+# What Are These?
+
+I mostly use this feature for commonly-reused things that aren't part of the default PF2e system.
+
+Examples:
 
 * Actors for common things which can be targeted and struck like an NPC, with correct stats for hardness and Hit Points, and other useful features and information. Examples: 
   * doors (wood, iron, stone, etc)
@@ -20,6 +24,8 @@ I mostly use this feature for commonly-reused things that aren't part of the def
   * Generic counters, affliction trackers, and timers.
   * Stat-modifying effects like "Less Armoured" that reduces AC.
   * "Reminder" tokens, such as "Reload Needed" or "Used Reaction". These don't have any automation functionality, but serve as a useful visual reminder.
+
+[![door example](screenshots/door.png)](actor-npc_door-wood-reinforced.json)
 
 > [!TIP]
 > I try to self-document every object. After import, you should be able to find information on use in the Notes or Description fields. You can also find this information in the JSON file itself, but it won't be highly human-readable.
@@ -55,6 +61,6 @@ This rollable table requires an official purchase from Paizo and some semi-techn
    * If you want to put the files in a different location, you can. You'll need to edit the JSON file before importing it and do a find-and-replace on the directory name. Doing that is beyond the scope of these instructions!
 1. At this point, import the JSON into a rollable table, as per the instructions above, and if you've done everything right it should just work.
 
-[![folder-popup](screenshots/harrow-1.png)](rollable-table-harrow-deck.json)
-[![folder-popup](screenshots/harrow-2.png)](rollable-table-harrow-deck.json)
-[![folder-popup](screenshots/harrow-3.png)](rollable-table-harrow-deck.json)
+[![harrow example](screenshots/harrow-1.png)](rollable-table-harrow-deck.json)
+[![harrow example](screenshots/harrow-2.png)](rollable-table-harrow-deck.json)
+[![harrow example](screenshots/harrow-3.png)](rollable-table-harrow-deck.json)
