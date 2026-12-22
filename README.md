@@ -11,6 +11,7 @@ Scroll up 👆 to see the directories. Click on each to see more.
 
 You can also browse using this list. 👇
 
+* [Importable JSON](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/importable-json#importable-json)
 * [Inline Rolls Cheat Sheet](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/inline-rolls.md)
 * [Macros](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/macros#macros)
 * [Recommended Modules](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/recommended-modules.md)
