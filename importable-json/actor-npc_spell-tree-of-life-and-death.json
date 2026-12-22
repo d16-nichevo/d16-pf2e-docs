@@ -1,0 +1,436 @@
+{
+  "folder": null,
+  "name": "Tree of Life and Death",
+  "type": "npc",
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "splatter": {
+        "bloodColor": ""
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "name": "Tree of Life and Death",
+    "displayName": 30,
+    "actorLink": false,
+    "depth": 1,
+    "texture": {
+      "src": "icons/magic/nature/tree-spirit-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 50,
+        "temp": 0,
+        "max": 50,
+        "details": ""
+      },
+      "ac": {
+        "value": 10,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      },
+      "resistances": [
+        {
+          "type": "all-damage",
+          "value": 10,
+          "exceptions": [],
+          "doubleVs": []
+        }
+      ],
+      "immunities": [
+        {
+          "type": "critical-hits",
+          "exceptions": []
+        },
+        {
+          "type": "precision",
+          "exceptions": []
+        }
+      ]
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 9
+      },
+      "blurb": "",
+      "publicNotes": "<section class=\"info\"><p><em>Adjust the current and maximum Hit Points of the Actor as per the Heightened rank of the spell.</em></p><p><em>Use the check-box in the Main tab to change the tree from Life to Death mode.</em></p><hr></section><p>@UUID[Compendium.pf2e.spells-srd.Item.GnAuGxu72vCIQH2P]{Tree of Life and Death}</p><p>@embed[inline Compendium.pf2e.spells-srd.Item.GnAuGxu72vCIQH2P]{Tree of Life and Death}</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": null
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 0
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 0
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 0,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 0,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "plant",
+        "wood"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "img": "icons/magic/nature/tree-spirit-green.webp",
+  "items": [
+    {
+      "type": "action",
+      "name": "Tree of Death Aura",
+      "system": {
+        "actionType": {
+          "value": "free"
+        },
+        "description": {
+          "value": "<p>A living creature that starts its turn within or enters the emanation takes void damage, with a @Check[fortitude|basic:true] (use the spellcaster's DC). A creature can only be damaged this way once per round.</p><ul><li><p>Rank 5 @Damage[5d4[void]|options:area-damage]</p></li><li><p>Rank 6 @Damage[6d4[void]|options:area-damage]</p></li><li><p>Rank 7 @Damage[7d4[void]|options:area-damage]</p></li><li><p>Rank 8 @Damage[8d4[void]|options:area-damage]</p></li><li><p>Rank 9 @Damage[9d4[void]|options:area-damage]</p></li><li><p>Rank 10 @Damage[10d4[void]|options:area-damage]</p></li></ul>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "Aura",
+            "radius": 10,
+            "appearance": {
+              "border": {
+                "color": "#000080"
+              },
+              "highlight": {}
+            },
+            "predicate": [
+              "tree-of-death"
+            ]
+          },
+          {
+            "key": "RollOption",
+            "option": "tree-of-death",
+            "label": "Tree of Death Mode",
+            "toggleable": true,
+            "value": false
+          },
+          {
+            "key": "TokenImage",
+            "value": "icons/magic/nature/tree-spirit-black.webp",
+            "predicate": [
+              "tree-of-death"
+            ]
+          },
+          {
+            "key": "TokenName",
+            "label": "Tree of Death",
+            "predicate": [
+              "tree-of-death"
+            ],
+            "value": "Tree of Death"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "aura",
+            "void"
+          ]
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": {
+            "schema": null,
+            "foundry": "14.371",
+            "system": "8.7.2"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "QQUXTP68w7iCEaPn",
+      "img": "icons/magic/nature/tree-spirit-black.webp",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1797946700829,
+        "modifiedTime": 1797946700829,
+        "lastModifiedBy": "9brlMUOQkI5hmgEH",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "action",
+      "name": "Tree of Life Aura",
+      "system": {
+        "actionType": {
+          "value": "free"
+        },
+        "description": {
+          "value": "<p>A living creature that starts its turn within or enters the emanation regains Hit Points. A creature can only be healed this way once per round.</p><ul><li><p>Rank 5 @Damage[5d4[vitality,healing]]</p></li><li><p>Rank 6 @Damage[5d4[vitality,healing]]</p></li><li><p>Rank 7 @Damage[5d4[vitality,healing]]</p></li><li><p>Rank 8 @Damage[5d4[vitality,healing]]</p></li><li><p>Rank 9 @Damage[5d4[vitality,healing]]</p></li><li><p>Rank 10 @Damage[5d4[vitality,healing]]</p></li></ul>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "Aura",
+            "radius": 10,
+            "appearance": {
+              "border": {
+                "color": "#0b2602"
+              },
+              "highlight": {
+                "color": "#beee18",
+                "alpha": 0.5
+              }
+            },
+            "predicate": [
+              {
+                "not": "tree-of-death"
+              }
+            ]
+          },
+          {
+            "key": "TokenName",
+            "label": "Tree of Life",
+            "predicate": [
+              {
+                "not": "tree-of-death"
+              }
+            ],
+            "value": "Tree of Life"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "aura",
+            "healing",
+            "vitality"
+          ]
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": {
+            "schema": null,
+            "foundry": "14.371",
+            "system": "8.7.2"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "deathNote": false
+      },
+      "effects": [],
+      "img": "icons/magic/nature/tree-spirit-green.webp",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1797946700829,
+        "modifiedTime": 1797946700829,
+        "lastModifiedBy": "9brlMUOQkI5hmgEH",
+        "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM.Item.QQUXTP68w7iCEaPn",
+        "duplicateSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM.Item.QQUXTP68w7iCEaPn",
+        "exportSource": null
+      },
+      "_id": "d7mBhCItDthNnsG3"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797946700829,
+    "modifiedTime": 1797946700829,
+    "lastModifiedBy": "9brlMUOQkI5hmgEH",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "deck16-beginner-box",
+      "uuid": "Actor.yxwEVlZlFzLXhFBM",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}
