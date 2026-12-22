@@ -16,8 +16,7 @@ Foundry allows you to import JSON files as scenes, actors, items, journals, and 
 1. Follow these steps in Foundry:
    1. Create a blank object of the type shown in the JSON file name.
       * For example, if the JSON file is named `actor-npc-dancing-skritt.json` then you'd go to the Actor tab and make a new Actor with sub-type NPC.
-      * > [!IMPORTANT]
-        > If the object has a sub-type, such as **Actor (NPC)**, make sure you create an object of the same subtype. If you get the sub-type wrong, the import might work, but the object won't work correctly.
+      * ⚠️ **NOTE:** If the object has a sub-type, such as **Actor (NPC)**, make sure you create an object of the same subtype. If you get the sub-type wrong, the import might work, but the object won't work correctly.
    1. Right-click the item in the sidebar.
    1. From the pop-up menu that appears, select **Import Data**.
    1. Select **Choose file**, select the JSON file you downloaded, and click **Import**.
