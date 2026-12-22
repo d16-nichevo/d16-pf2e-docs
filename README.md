@@ -15,3 +15,16 @@ You can also browse using this list. 👇
 * [Inline Rolls Cheat Sheet](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/inline-rolls.md)
 * [Macros](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/macros#macros)
 * [Recommended Modules](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/recommended-modules.md)
+
+# Miscellaneous Notes and Links
+
+This section contains bits of information that didn't fit anywhere else.
+
+## Rules Elements
+
+Rules elements are little bits of JSON text that drive the automation in Foundry. You can achieve very powerful effects with these. Read more [here](https://github.com/foundryvtt/pf2e/wiki/Quickstart-guide-for-rule-elements).
+
+> [!NOTE]
+> By default players cannot interact with Rules Elements. The GM can allow them to do so in the system settings.
+
+In the future, I might document Rules Elements in more detail.
