@@ -1,0 +1,74 @@
+{
+  "name": "Generic Timer",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.959,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "description": {
+      "value": "<p>This is a generic timer effect.</p><p>To alter the time remaining, mouse over the effect icon and click the edit (✏️) button.</p><hr><p>Drag the effect onto a token, or add it to your <a href=\"https://foundryvtt.com/article/macros/\">macro hotbar</a> and click it to apply to selected token(s).</p><p>Clear the effect when you don't need the reminder anymore.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": 1,
+      "unit": "hours",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": null,
+    "fromSpell": false,
+    "context": null
+  },
+  "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911192993,
+    "modifiedTime": 1797911192993,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.Lf4zwl8ryl0Y2G3V",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.Lf4zwl8ryl0Y2G3V",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

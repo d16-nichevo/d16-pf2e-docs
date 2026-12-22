@@ -1,0 +1,74 @@
+{
+  "name": "Used Reaction",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.943,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "description": {
+      "value": "<p>This effect signals that this creature has used its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2023\">reaction</a>.</p><hr><p>Drag the effect onto a token, or add it to your <a href=\"https://foundryvtt.com/article/macros/\">macro hotbar</a> and click it to apply to selected token(s).</p><p>It should automatically remove itself at the start of turn.</p><p></p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": null,
+    "fromSpell": false,
+    "context": null
+  },
+  "img": "systems/pf2e/icons/actions/Reaction.webp",
+  "folder": "0LUC921wwugWpGee",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911331781,
+    "modifiedTime": 1797911353166,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.HJgM9jQeP2d5bPYk",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.HJgM9jQeP2d5bPYk",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

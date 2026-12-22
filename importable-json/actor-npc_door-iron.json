@@ -1,0 +1,245 @@
+{
+  "prototypeToken": {
+    "displayName": 30,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar2": {
+      "attribute": "attributes.ac.value"
+    },
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "name": "Iron Door",
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "texture": {
+      "src": "icons/equipment/shield/Scutum-steel-worn.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "name": "Door (Iron)",
+  "type": "npc",
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 72,
+        "temp": 0,
+        "max": 72,
+        "details": ""
+      },
+      "ac": {
+        "value": 10,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 0,
+        "otherSpeeds": [],
+        "details": ""
+      },
+      "immunities": [
+        {
+          "type": "critical-hits",
+          "exceptions": []
+        },
+        {
+          "type": "object-immunities",
+          "exceptions": []
+        }
+      ],
+      "resistances": [],
+      "hardness": {
+        "value": 18
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": -1
+      },
+      "blurb": "",
+      "publicNotes": "<p>Complete rules for doors are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2795\">here</a>.</p><table><thead><tr><th><p><span style=\"font-size:80%\"><strong>Situation</strong></span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Force Open}</span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Pick a Lock}</span></p></th></tr></thead><tbody><tr><td><p><span style=\"font-size:80%\">Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:15]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">Exceptionally Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.PBlxTrEyr3qXFBqq]{Lock (Poor)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">2 x @Check[type:thievery|dc:15]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.JZXCTwoIWoGKjMX6]{Lock (Simple)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:25]</span></p></td><td><p><span style=\"font-size:80%\">3 x @Check[type:thievery|dc:20|showDC:all]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.q2TYVAMaK6UfenbV]{Lock (Average)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:30]</span></p></td><td><p><span style=\"font-size:80%\">4 x @Check[type:thievery|dc:25]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.byKAxLyN7AXySmw7]{Lock (Good)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:35]</span></p></td><td><p><span style=\"font-size:80%\">5 x @Check[type:thievery|dc:30]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.8xWA0demi2yQsl3C]{Lock (Superior)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:45]</span></p></td><td><p><span style=\"font-size:80%\">6 x @Check[type:thievery|dc:40]</span></p></td></tr></tbody></table>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": null
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.933,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 0
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 0
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 0,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 0,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "construct"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "img": "icons/equipment/shield/Scutum-steel-worn.webp",
+  "items": [],
+  "folder": "M99AwNHKkJ2sT5bo",
+  "flags": {
+    "pf2e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797910915626,
+    "modifiedTime": 1797910915626,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.ec9dQF5Pj6tQUirj",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Actor.ec9dQF5Pj6tQUirj",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

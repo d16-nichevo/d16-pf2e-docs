@@ -1,0 +1,89 @@
+{
+  "name": "Less Armoured",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Something is reducing this character's AC. The character takes an untyped penalty to AC equal to the effect's counter.</p><p>Usually the GM will use this effect for NPCs who aren't wearing armour when they normally would. But it might be useful in other circumstances.</p><hr><p>Drag the effect onto a token, or add it to your <a href=\"https://foundryvtt.com/article/macros/\">macro hotbar</a> and click it to apply to selected token(s).</p><p>Clear the effect when you don't need the reminder anymore.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "ac"
+        ],
+        "value": "-@item.badge.value"
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.943,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": {
+      "type": "counter",
+      "value": 1,
+      "labels": null,
+      "loop": false,
+      "min": null,
+      "max": null
+    },
+    "context": null,
+    "unidentified": false,
+    "fromSpell": false
+  },
+  "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
+  "folder": "0LUC921wwugWpGee",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911209288,
+    "modifiedTime": 1797911209288,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.Ej9hGb75AVqpXMtA",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.Ej9hGb75AVqpXMtA",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

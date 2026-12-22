@@ -1,0 +1,77 @@
+{
+  "folder": "0LUC921wwugWpGee",
+  "name": "Free Hand",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>This effect reminds that a creature currently has a free hand. Usually this reminder is useful only for a creature that normally has both hands occupied (such as with a two-handed weapon).</p><p>Set the effect's counter to 2 if you wish to show the creature has both hands free.</p><p>Before the creature can attack normally, it may need to @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interact} to draw a weapon or change its grip.</p><hr><p>Drag the effect onto a token, or add it to your <a href=\"https://foundryvtt.com/article/macros/\">macro hotbar</a> and click it to apply to selected token(s).</p><p>Clear the effect when you don't need the reminder anymore.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": {
+      "type": "counter",
+      "value": 1,
+      "labels": null,
+      "min": null,
+      "max": 2,
+      "loop": false
+    },
+    "fromSpell": false,
+    "context": null
+  },
+  "img": "icons/skills/melee/hand-grip-staff-blue.webp",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911109249,
+    "modifiedTime": 1797911109249,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.kWkUs9sbccLxpFfW",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.kWkUs9sbccLxpFfW",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

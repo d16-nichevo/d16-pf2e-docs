@@ -1,0 +1,478 @@
+{
+  "prototypeToken": {
+    "displayName": 30,
+    "displayBars": 20,
+    "bar2": {
+      "attribute": "attributes.ac.value"
+    },
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "splatter": {
+        "bloodColor": "#fffff1ff"
+      }
+    },
+    "height": 0.5,
+    "width": 0.5,
+    "name": "Light Orb",
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "texture": {
+      "src": "systems/pf2e/icons/spells/light.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.2,
+      "angle": 360,
+      "bright": 0,
+      "color": "#d7eafe",
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": "sunburst",
+        "speed": 1,
+        "intensity": 10,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 0.5
+  },
+  "name": "Light",
+  "type": "npc",
+  "ownership": {
+    "default": 2
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 0,
+        "temp": 0,
+        "max": 0,
+        "details": ""
+      },
+      "ac": {
+        "value": 10,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 0,
+        "otherSpeeds": [
+          {
+            "type": "fly",
+            "value": 60
+          }
+        ],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": -1
+      },
+      "blurb": "",
+      "publicNotes": "<p><em>This actor's token automatically glows as per the unheightened spell.</em></p><p><em>Use the Heightened (4th) checkbox to change it to the brighter, heightened version.</em></p><hr><p>@UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Light}</p><p>@embed[inline Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Light}.</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": null
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.935,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 0
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 0
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 0,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 0,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "light"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "tiny"
+      }
+    }
+  },
+  "img": "systems/pf2e/icons/spells/light.webp",
+  "items": [
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Light: Heightened (4th)",
+      "sort": 200000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>This applies automatically when <strong>Heightened (4th)</strong> at the top of this sheet is checked.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "TokenLight",
+            "predicate": [
+              "rank4"
+            ],
+            "value": {
+              "alpha": 0.2,
+              "animation": {
+                "intensity": 10,
+                "speed": 1,
+                "type": "sunburst"
+              },
+              "bright": 60,
+              "color": "#d7eafe",
+              "dim": 120
+            }
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "value": [
+            "aura",
+            "light"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": {
+            "schema": 0.935,
+            "foundry": "14.371",
+            "system": "8.7.2"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1797910543329,
+        "modifiedTime": 1797910543329,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_id": "u6qCfszWlKy9tvyK"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Heightened (4th)",
+      "sort": 500000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "domain": "all",
+            "key": "RollOption",
+            "option": "rank4",
+            "toggleable": true,
+            "value": false
+          },
+          {
+            "inMemoryOnly": true,
+            "key": "GrantItem",
+            "predicate": [
+              "rank4"
+            ],
+            "uuid": "Actor.RFzgpvsQb7dAwvmA"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "value": [
+            "concentrate"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": {
+            "schema": 0.935,
+            "foundry": "14.371",
+            "system": "8.7.2"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1797910543329,
+        "modifiedTime": 1797910543329,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_id": "rAc6f3Tqiu63KRWd"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Light",
+      "sort": 200000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>This applies automatically when <strong>Heightened (4th)</strong> at the top of this sheet is unchecked.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "TokenLight",
+            "predicate": [
+              {
+                "not": "rank4"
+              }
+            ],
+            "value": {
+              "alpha": 0.2,
+              "animation": {
+                "intensity": 10,
+                "speed": 1,
+                "type": "sunburst"
+              },
+              "bright": 20,
+              "color": "#d7eafe",
+              "dim": 40
+            }
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "value": [
+            "aura",
+            "light"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": {
+            "schema": 0.935,
+            "foundry": "14.371",
+            "system": "8.7.2"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1797910543329,
+        "modifiedTime": 1797910543329,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_id": "1KTzjDXfozoQRcjl"
+    }
+  ],
+  "folder": "dqTSHf3JSxOLmG54",
+  "flags": {
+    "pf2e": {
+      "lootable": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797910543329,
+    "modifiedTime": 1797910543329,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.DXs5TClRXNZdAxdk",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Actor.DXs5TClRXNZdAxdk",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

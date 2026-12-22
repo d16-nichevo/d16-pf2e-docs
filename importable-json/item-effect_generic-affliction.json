@@ -1,0 +1,81 @@
+{
+  "name": "Generic Affliction",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.959,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "description": {
+      "value": "<p>This effect represents an affliction with stages. Increase or decrease the counter to represent the stage. Edit the effect, if need be, to disambiguate it.</p><p>Full rules for afflictions are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2389&amp;Redirected=1\">here</a>.</p><hr><p>Drag the effect onto a token, or add it to your <a href=\"https://foundryvtt.com/article/macros/\">macro hotbar</a> and click it to apply to selected token(s).</p><p>It should automatically remove itself at the start of turn.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": {
+      "type": "counter",
+      "value": 1,
+      "labels": null,
+      "min": null,
+      "max": null,
+      "loop": false
+    },
+    "fromSpell": false,
+    "context": null
+  },
+  "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911158947,
+    "modifiedTime": 1797911158947,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.WAeP2VPg2RLODH2W",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    },
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.WAeP2VPg2RLODH2W",
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0
+  }
+}

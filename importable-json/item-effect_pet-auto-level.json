@@ -1,0 +1,106 @@
+{
+  "name": "Pet Auto-level Effect",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.961,
+      "previous": {
+        "schema": 0.959,
+        "foundry": "14.371",
+        "system": "8.7.2"
+      }
+    },
+    "description": {
+      "value": "<p>This effect automates some level-based values for a @UUID[Compendium.pf2e.feats-srd.Item.6yPrvbSDaa8glLjn]{Pet}. Drag this effect onto an NPC.</p><ul><li><p><strong>Level</strong><br>Set to equal the pet owner's level. Keep this up-to-date as you level!</p></li><li><p><strong>AC and Saving Throws</strong><br>Set these equal to the owner's same value, minus the level component. This will <em>mostly</em> automate these values, but you may have to tweak occasionally.</p></li><li><p><strong>Hit Points</strong><br>Set the base to zero. The effect will add 5 HP per level.</p></li><li><p><strong>Perception and All Skills</strong><br>For each, leave unset, or set to base to zero. The effect will set these correctlly.</p></li><li><p><strong>All Other Values</strong><br>Set all these manually (e.g. senses, speed).</p></li></ul>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "label": "Pet HP",
+        "value": 5,
+        "selector": [
+          "hp-per-level"
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "value": "@actor.level",
+        "label": "Pet Proficiency",
+        "selector": [
+          "skill-check",
+          "perception",
+          "ac",
+          "saving-throw"
+        ],
+        "type": "proficiency",
+        "priority": 90
+      },
+      {
+        "key": "FlatModifier",
+        "value": 3,
+        "label": "Pet Bonus for Perception, Acrobatics, and Stealth",
+        "selector": [
+          "acrobatics",
+          "stealth",
+          "perception"
+        ]
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 0
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": false
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": null,
+    "fromSpell": false,
+    "context": null
+  },
+  "img": "icons/creatures/abilities/paw-print-yellow.webp",
+  "folder": "rKEhTjZgRYvIcjKI",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1797911380931,
+    "modifiedTime": 1797911380931,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-items.Item.hKreoRm0gC99vhKD",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Item.hKreoRm0gC99vhKD",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

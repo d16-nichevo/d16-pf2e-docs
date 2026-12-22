@@ -19,7 +19,7 @@ I mostly use this feature for commonly-reused things that aren't part of the def
 * Active Effects for tokens. Examples:
   * Generic counters, affliction trackers, and timers.
   * Stat-modifying effects like "Less Armoured" that reduces AC.
-  * "Reminder" tokens, such as "Reload Needed" or "Used Reaction".
+  * "Reminder" tokens, such as "Reload Needed" or "Used Reaction". These don't have any automation functionality, but serve as a useful visual reminder.
 
 > [!TIP]
 > I try to self-document every object. After import, you should be able to find information on use in the Notes or Description fields. You can also find this information in the JSON file itself, but it won't be highly human-readable.
@@ -28,10 +28,11 @@ I mostly use this feature for commonly-reused things that aren't part of the def
 
 1. Download the JSON file.
 1. Follow these steps in Foundry:
-   1. Create a blank object of the type shown in the JSON file name.
-      * For example, if the JSON file is named `actor-npc-dancing-skritt.json` then you'd go to the Actor tab and make a new Actor with sub-type NPC.
-      * ⚠️ **NOTE:** If the object has a sub-type, such as **Actor (NPC)**, make sure you create an object of the same subtype. If you get the sub-type wrong, the import might work, but the object won't work correctly.
-   1. Right-click the item in the sidebar.
+   1. Create a blank object of the correct type.
+      * The type and sub-type of the object is shown in the file name before the underscore character (`_`).
+      * For example, if the JSON file is named `actor-npc_dancing-skritt.json` then you'd go to the Actor tab and make a new Actor with sub-type NPC.
+      * ⚠️ **NOTE:** If you get the sub-type wrong, the import might succeed, but the object won't work correctly.
+   1. Right-click your newly-created item in the sidebar.
    1. From the pop-up menu that appears, select **Import Data**.
    1. Select **Choose file**, select the JSON file you downloaded, and click **Import**.
    1. Your object should now contain the imported data.
