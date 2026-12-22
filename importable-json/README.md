@@ -25,10 +25,10 @@ Examples:
   * Stat-modifying effects like "Less Armoured" that reduces AC.
   * "Reminder" tokens, such as "Reload Needed" or "Used Reaction". These don't have any automation functionality, but serve as a useful visual reminder.
 
-[![door example](screenshots/door.png)](actor-npc_door-wood-reinforced.json)
-
 > [!TIP]
 > I try to self-document every object. After import, you should be able to find information on use in the Notes or Description fields. You can also find this information in the JSON file itself, but it won't be highly human-readable.
+
+[![door example](screenshots/door.png)](actor-npc_door-wood-reinforced.json)
 
 # Importing a JSON File into Foundry
 
