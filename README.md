@@ -20,6 +20,10 @@ You can also browse using this list. 👇
 
 This section contains bits of information that didn't fit anywhere else.
 
+## Non-Foundry Pathfinder Resources
+
+I maintain a list of useful links [here](https://rpg.deck16.net/).
+
 ## Rules Elements
 
 Rules elements are little bits of JSON text that drive the automation in Foundry. You can achieve very powerful effects with these. Read more [here](https://github.com/foundryvtt/pf2e/wiki/Quickstart-guide-for-rule-elements).
@@ -28,3 +32,7 @@ Rules elements are little bits of JSON text that drive the automation in Foundry
 > By default players cannot interact with Rules Elements. The GM can allow them to do so in the system settings.
 
 In the future, I might document Rules Elements in more detail.
+
+## Contact the Author
+
+You can contact me [here](https://deck16.net/contact).
