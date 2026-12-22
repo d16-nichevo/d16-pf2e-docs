@@ -8,9 +8,23 @@ Scroll up 👆 to see the collection of JSON files.
 > [!TIP]
 > If you can't see any files above, make sure you're in the right place by [clicking here](https://github.com/d16-nichevo/d16-pf2e-docs/tree/main/importable-json).
 
-# Using Importable JSON
+Foundry allows you to import JSON files as scenes, actors, items, journals, and more. This section contains a selection of those.
 
-Foundry allows you to import JSON files as scenes, actors, items, journals, and more. To do this:
+I mostly use this feature for commonly-reused things that aren't part of the default PF2e system. For example:
+
+* Actors for common things which can be targeted and struck like an NPC, with correct stats for hardness and Hit Points, and other useful features and information. Examples: 
+  * doors (wood, iron, stone, etc)
+  * a "dropped torch" that can be dragged onto the map to emit light
+  * spell effect "objects" like [*protector tree*](https://2e.aonprd.com/Spells.aspx?ID=2015&Redirected=1) or [*containment*](https://2e.aonprd.com/Spells.aspx?ID=1981)'s barrier.
+* Active Effects for tokens. Examples:
+  * Generic counters, affliction trackers, and timers.
+  * Stat-modifying effects like "Less Armoured" that reduces AC.
+  * "Reminder" tokens, such as "Reload Needed" or "Used Reaction".
+
+> [!TIP]
+> I try to self-document every object. After import, you should be able to find information on use in the Notes or Description fields. You can also find this information in the JSON file itself, but it won't be highly human-readable.
+
+# Importing a JSON File into Foundry
 
 1. Download the JSON file.
 1. Follow these steps in Foundry:
@@ -21,7 +35,6 @@ Foundry allows you to import JSON files as scenes, actors, items, journals, and 
    1. From the pop-up menu that appears, select **Import Data**.
    1. Select **Choose file**, select the JSON file you downloaded, and click **Import**.
    1. Your object should now contain the imported data.
-   1. For objects with in-built **Notes** fields, consult that field for tips on usage.
 
 # Special Extra Steps
 
