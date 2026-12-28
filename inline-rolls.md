@@ -37,5 +37,4 @@ Inline rolls are bits of text that turn into clickable buttons. These can be in 
 | Line | <kbd>📏120-foot line</kbd> | `@Template[type:line\|distance:120]`
 | Wide Line (or Rectangle) | <kbd>📏30-foot line</kbd> | `@Template[type:line\|distance:30\|width:30]`
 
-
 ⚠️ Items marked with this symbol don't seem to be working in Foundry at the time of writing.
