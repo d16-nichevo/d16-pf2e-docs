@@ -5,6 +5,9 @@
 // All credit for this macro goes to "willisrocks"
 // Source: https://github.com/foundry-vtt-community/macros/blob/main/token/end_turn.js
 
+// You may prefer a more advanced version of this macro.
+// See: roll-initiative-end-turn.js
+
 // You don't need to change the code below.
 
 const isGM = game.user.isGM;
