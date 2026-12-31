@@ -14,153 +14,110 @@
 // You don't need to change the code below.
 
 (async () => {
-    const SKILLS = [
-        { key: "perception", label: "Perception" },
-        { key: "acrobatics", label: "Acrobatics" },
-        { key: "arcana", label: "Arcana" },
-        { key: "athletics", label: "Athletics" },
-        { key: "crafting", label: "Crafting" },
-        { key: "deception", label: "Deception" },
-        { key: "diplomacy", label: "Diplomacy" },
-        { key: "intimidation", label: "Intimidation" },
-        { key: "medicine", label: "Medicine" },
-        { key: "nature", label: "Nature" },
-        { key: "occultism", label: "Occultism" },
-        { key: "performance", label: "Performance" },
-        { key: "religion", label: "Religion" },
-        { key: "society", label: "Society" },
-        { key: "stealth", label: "Stealth" },
-        { key: "survival", label: "Survival" },
-        { key: "thievery", label: "Thievery" }
-    ];
-    const notifyError = message => ui.notifications.error(message);
-    const notifyWarn = message => ui.notifications.warn(message);
-    const isGM = game.user.isGM;
-    const isOwned = actor => isGM || actor?.isOwner === true;
-    const canRollInitiative = actor =>
-        actor && ["character", "npc"].includes(actor.type);
-    const hasRolled = combatant =>
-        combatant?.initiative !== null &&
-        combatant?.initiative !== undefined;
-    const combat = game.combat;
-    if (!combat) {
-        notifyError("No active combat encounter.");
+    const SKILLS = ["perception","acrobatics","arcana","athletics","crafting","deception","diplomacy","intimidation","medicine","nature","occultism","performance","religion","society","stealth","survival","thievery"];
+    const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+    const ownsActor = actor => game.user.isGM || actor?.isOwner === true;
+    const validToken = token => token?.actor && ownsActor(token.actor) && ["character","npc"].includes(token.actor.type);
+    let combat = game.combat && (!game.combat.scene || game.combat.scene.id === canvas.scene.id) ? game.combat : null;
+    if (!combat && !game.user.isGM) {
+        ui.notifications.error("No active encounter.");
         return;
     }
-    const eligible = [];
-    for (const token of canvas.tokens.controlled) {
-        const combatant = combat.combatants.find(c => {
-            if (c.tokenId !== token.id) return false;
-            const sceneId = c.sceneId ?? c.token?.parent?.id;
-            return !sceneId || sceneId === canvas.scene.id;
-        });
-        if (!combatant) continue;
-        if (hasRolled(combatant)) continue;
-        const actor = combatant.actor;
-        if (!canRollInitiative(actor)) continue;
-        if (!isOwned(actor)) continue;
-        eligible.push({
-            combatant,
-            actor,
-            token
-        });
+    const getCombatant = token => combat?.combatants.find(c => c.tokenId === token.id);
+    const isEligible = token => {
+        const combatant = getCombatant(token);
+        return !combatant || combatant.initiative === null || combatant.initiative === undefined;
+    };
+    let tokens = canvas.tokens.controlled.filter(token => validToken(token) && isEligible(token));
+    if (tokens.length === 0 && game.user.character) {
+        tokens = canvas.tokens.placeables.filter(token => token.actor?.id === game.user.character.id && validToken(token) && isEligible(token));
     }
-    let candidates = eligible;
-    if (candidates.length === 0) {
-        if (!combat.started) {
-            notifyError("The combat encounter has not begun.");
-            return;
-        }
-        const current = combat.combatant;
-        if (!current) {
-            notifyError("There is no current combatant.");
-            return;
-        }
-        const actor = current.actor;
-        if (!isOwned(actor)) {
-            notifyError("It's not your turn.");
-            return;
-        }
-        if (!hasRolled(current)) {
-            if (!canRollInitiative(actor)) {
-                notifyError("The current combatant cannot roll initiative.");
-                return;
+    if (tokens.length === 0) {
+        if (game.user.isGM) {
+            if (combat) {
+                if (!combat.started) {
+                    await combat.startCombat();
+                } else {
+                    await combat.nextTurn();
+                }
+            } else {
+                ui.notifications.error("Please select at least one owned token.");
             }
-            candidates = [{
-                combatant: current,
-                actor,
-                token: current.token?.object ?? null
-            }];
-        } else {
+        } else if (combat?.started && combat.combatant && ownsActor(combat.combatant.actor)) {
             await combat.nextTurn();
-            return;
+        } else {
+            ui.notifications.error("It's not your turn.");
         }
-    }
-    const availableSkills = SKILLS.filter(skill =>
-        candidates.every(({ actor }) =>
-            typeof actor.getStatistic === "function" &&
-            actor.getStatistic(skill.key)
-        )
-    );
-    if (availableSkills.length === 0) {
-        notifyError("No suitable initiative statistics were found.");
         return;
     }
-    let defaultSkill = "perception";
-    if (candidates.length === 1) {
-        defaultSkill =
-            candidates[0].actor.system.initiative?.statistic ??
-            "perception";
-    }
-    if (!availableSkills.some(s => s.key === defaultSkill)) {
-        defaultSkill = availableSkills.some(s => s.key === "perception")
-            ? "perception"
-            : availableSkills[0].key;
-    }
-    if (candidates.length > 1) {
-        defaultSkill = availableSkills.some(s => s.key === "perception")
-            ? "perception"
-            : availableSkills[0].key;
-    }
-    const options = availableSkills.map(skill => `
-        <option value="${skill.key}"
-            ${skill.key === defaultSkill ? "selected" : ""}>
-            ${skill.label}
-        </option>
-    `).join("");
-    const candidateNames = candidates
-        .map(c => c.actor.name)
-        .join(", ");
+    const defaultSkill = tokens.length === 1 && tokens[0].actor.type === "character"
+        ? tokens[0].actor.system.initiative?.statistic ?? "perception"
+        : "perception";
+    const options = SKILLS.map(skill => `<option value="${skill}" ${skill === defaultSkill ? "selected" : ""}>${skill.charAt(0).toUpperCase() + skill.slice(1)}</option>`).join("");
+    const names = tokens.map(token => escapeHTML(token.name)).join(", ");
     new Dialog({
         title: "Roll Initiative",
-        content: `
-            <form>
-                <div class="form-group">
-                    <label>Initiative statistic</label>
-                    <select id="initiative-statistic" style="width:100%">
-                        ${options}
-                    </select>
-                </div>
-                <p>
-                    <small>
-                        Rolling initiative for:
-                        <br>${candidateNames}
-                    </small>
-                </p>
-            </form>
-        `,
+        content: `<p>Choose the initiative skill for:</p><p>${names}</p><div class="form-group"><label>Skill:</label> <select id="initiative-skill">${options}</select></div><br/>`,
         buttons: {
             roll: {
                 label: "Roll Initiative",
-				callback: async (html, button) => {
-					const skill = html.find(
-						"#initiative-statistic"
-					).val();
-					const skipDialog = game.keyboard.isModifierActive(
-						KeyboardManager.MODIFIER_KEYS.SHIFT
-					);
-					await rollInitiative(candidates, skill, skipDialog);
-				}
+                callback: async html => {
+                    const skill = html.find("#initiative-skill").val();
+                    const skipDialog = game.keyboard.isModifierActive(KeyboardManager.MODIFIER_KEYS.SHIFT);
+                    if (!combat) {
+                        try {
+                            combat = await Combat.create({scene: canvas.scene.id, active: true});
+                        } catch (error) {
+                            console.error("Failed to create encounter:", error);
+                            ui.notifications.error("Could not create an encounter.");
+                            return;
+                        }
+                    }
+                    const missingTokens = tokens.filter(token => !getCombatant(token));
+                    if (missingTokens.length) {
+                        try {
+                            await TokenDocument.createCombatants(missingTokens.map(token => token.document), {combat});
+                        } catch (error) {
+                            console.error("Failed to add tokens to encounter:", error);
+                            ui.notifications.error("Could not add all tokens to the encounter.");
+                            return;
+                        }
+                    }
+                    let successes = 0;
+                    const failures = [];
+                    for (const token of tokens) {
+                        const actor = token.actor;
+                        const combatant = getCombatant(token);
+                        if (!combatant) {
+                            failures.push(token.name);
+                            continue;
+                        }
+                        try {
+                            if (actor.type === "character") {
+                                await actor.update({"system.initiative.statistic": skill});
+                                await actor.initiative.roll({combatant, skipDialog});
+                            } else {
+                                const originalSkill = actor.system.initiative?.statistic ?? "perception";
+                                try {
+                                    await actor.update({"system.initiative.statistic": skill});
+                                    await actor.initiative.roll({combatant, skipDialog});
+                                } finally {
+                                    await actor.update({"system.initiative.statistic": originalSkill});
+                                }
+                            }
+                            successes++;
+                        } catch (error) {
+                            console.error(`Initiative roll failed for ${token.name}:`, error);
+                            failures.push(token.name);
+                        }
+                    }
+                    if (successes) {
+                        ui.notifications.info(`Initiative rolled for ${successes} combatant${successes === 1 ? "" : "s"}.`);
+                    }
+                    if (failures.length) {
+                        ui.notifications.error(`Failed to roll initiative for: ${failures.join(", ")}.`);
+                    }
+                }
             },
             cancel: {
                 label: "Cancel"
@@ -168,80 +125,4 @@
         },
         default: "roll"
     }).render(true);
-    async function rollInitiative(originalCandidates, skill, skipDialog = false) {
-        let successes = 0;
-        const failures = [];
-        for (const original of originalCandidates) {
-            try {
-                const combatant = combat.combatants.find(
-                    c => c.id === original.combatant.id
-                );
-                if (!combatant) {
-                    throw new Error("Combatant is no longer in combat.");
-                }
-                if (hasRolled(combatant)) {
-                    throw new Error("Initiative has already been rolled.");
-                }
-                const actor = combatant.actor;
-                if (!canRollInitiative(actor)) {
-                    throw new Error("Unsupported actor type.");
-                }
-                if (!isOwned(actor)) {
-                    throw new Error("You no longer own this actor.");
-                }
-                if (!actor.getStatistic(skill)) {
-                    throw new Error(
-                        `The statistic '${skill}' is unavailable.`
-                    );
-                }
-                if (actor.type === "character") {
-                    if (actor.system.initiative?.statistic !== skill) {
-                        await actor.update({
-                            "system.initiative.statistic": skill
-                        });
-                    }
-                    await actor.initiative.roll({ combatant, skipDialog });
-                }
-                else if (actor.type === "npc") {
-                    const originalStatistic =
-                        actor.system.initiative?.statistic ?? "perception";
-                    let changed = false;
-                    try {
-                        await actor.update({
-                            "system.initiative.statistic": skill
-                        });
-                        changed = true;
-                        await actor.initiative.roll({ combatant, skipDialog });
-                    } finally {
-                        if (changed) {
-                            await actor.update({
-                                "system.initiative.statistic":
-                                    originalStatistic
-                            });
-                        }
-                    }
-                }
-                successes++;
-            } catch (error) {
-                console.error(
-                    "Initiative macro error:",
-                    original.actor.name,
-                    error
-                );
-                failures.push(
-                    `${original.actor.name}: ${error.message}`
-                );
-            }
-        }
-        if (successes > 0) {
-            ui.notifications.info(
-                `Initiative rolled for ${successes} combatant(s).`
-            );
-        }
-        if (failures.length > 0) {
-            notifyWarn(
-                `Some initiative rolls failed:\n${failures.join("\n")}`
-            );
-        }
-    }
 })();
