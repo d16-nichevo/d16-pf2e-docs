@@ -1,5 +1,5 @@
 {
-  "folder": "dqTSHf3JSxOLmG54",
+  "folder": null,
   "name": "Wall of Ice",
   "type": "npc",
   "ownership": {
@@ -122,7 +122,7 @@
         "value": ""
       },
       "speed": {
-        "value": 25,
+        "value": 0,
         "otherSpeeds": [],
         "details": ""
       },
@@ -291,8 +291,8 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.2",
-        "createdTime": 1797910550976,
-        "modifiedTime": 1797910550976,
+        "createdTime": 1798878522099,
+        "modifiedTime": 1798878522099,
         "lastModifiedBy": "2wvA6k6rfMJmdHVU",
         "compendiumSource": null,
         "duplicateSource": null,
@@ -305,14 +305,14 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910550976,
-    "modifiedTime": 1797910550976,
+    "createdTime": 1798878522099,
+    "modifiedTime": 1798878522099,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.ECPYK7AAGQEDKxdq",
     "duplicateSource": null,
     "exportSource": {
       "worldId": "zonza",
-      "uuid": "Actor.ggLtWrvGhgJgxb40",
+      "uuid": "Actor.ECPYK7AAGQEDKxdq",
       "coreVersion": "14.371",
       "systemId": "pf2e",
       "systemVersion": "8.7.2"

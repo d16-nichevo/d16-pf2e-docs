@@ -121,7 +121,7 @@
         "value": ""
       },
       "speed": {
-        "value": 25,
+        "value": 0,
         "otherSpeeds": [],
         "details": ""
       }
@@ -145,7 +145,8 @@
         "authors": "",
         "license": "OGL",
         "remaster": false
-      }
+      },
+      "alliance": null
     },
     "resources": {},
     "_migration": {
@@ -206,14 +207,14 @@
   },
   "img": "systems/pf2e/icons/spells/protector-tree.webp",
   "items": [],
-  "folder": "dqTSHf3JSxOLmG54",
+  "folder": null,
   "flags": {},
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910544571,
-    "modifiedTime": 1797910544571,
+    "createdTime": 1798878522101,
+    "modifiedTime": 1798878522101,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.tRCOVmFOQVhRBhWg",
     "duplicateSource": null,

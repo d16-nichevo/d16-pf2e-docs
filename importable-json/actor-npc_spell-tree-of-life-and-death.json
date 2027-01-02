@@ -122,7 +122,7 @@
         "value": ""
       },
       "speed": {
-        "value": 25,
+        "value": 0,
         "otherSpeeds": [],
         "details": ""
       },
@@ -315,9 +315,9 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.2",
-        "createdTime": 1797946700829,
-        "modifiedTime": 1797946700829,
-        "lastModifiedBy": "9brlMUOQkI5hmgEH",
+        "createdTime": 1798878522104,
+        "modifiedTime": 1798878522104,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -405,9 +405,9 @@
         "coreVersion": "14.371",
         "systemId": "pf2e",
         "systemVersion": "8.7.2",
-        "createdTime": 1797946700829,
-        "modifiedTime": 1797946700829,
-        "lastModifiedBy": "9brlMUOQkI5hmgEH",
+        "createdTime": 1798878522104,
+        "modifiedTime": 1798878522104,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
         "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM.Item.QQUXTP68w7iCEaPn",
         "duplicateSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM.Item.QQUXTP68w7iCEaPn",
         "exportSource": null
@@ -420,13 +420,13 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797946700829,
-    "modifiedTime": 1797946700829,
-    "lastModifiedBy": "9brlMUOQkI5hmgEH",
+    "createdTime": 1798878522104,
+    "modifiedTime": 1798878522106,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.yxwEVlZlFzLXhFBM",
     "duplicateSource": null,
     "exportSource": {
-      "worldId": "deck16-beginner-box",
+      "worldId": "zonza",
       "uuid": "Actor.yxwEVlZlFzLXhFBM",
       "coreVersion": "14.371",
       "systemId": "pf2e",

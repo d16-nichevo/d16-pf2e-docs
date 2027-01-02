@@ -1,0 +1,486 @@
+{
+  "folder": null,
+  "name": "Spirit Thrall",
+  "type": "npc",
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "splatter": {
+        "bloodColor": "#5dfbf6ff"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "name": "Spirit Thrall",
+    "displayName": 30,
+    "actorLink": false,
+    "depth": 1,
+    "texture": {
+      "src": "icons/magic/death/undead-ghost-scream-teal.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 1,
+        "temp": 0,
+        "max": 1,
+        "details": ""
+      },
+      "ac": {
+        "value": 10,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 15,
+        "otherSpeeds": [],
+        "details": ""
+      },
+      "immunities": [
+        {
+          "type": "bleed",
+          "exceptions": []
+        },
+        {
+          "type": "death-effects",
+          "exceptions": []
+        },
+        {
+          "type": "poison",
+          "exceptions": []
+        },
+        {
+          "type": "disease",
+          "exceptions": []
+        }
+      ]
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": -1
+      },
+      "blurb": "",
+      "publicNotes": "<p><em>Import this actor from the Compendium, then make these changes:</em></p><ul><li><p><em>Adjust its unarmed Strike modifier(s) to equal your spell attack modifier.</em></p></li><li><p><em>Check <strong>Higher Level Strike Damage</strong> (on the Main tab) if needed, and select the correct value.</em></p></li></ul><p><em>You may need to update these occasionally as you level.</em></p><hr><p>A thrall is a level –1 creature with the mindless and undead traits. It's not a minion, nor does it have the summoned trait. It has 1 Hit Point and is immune to bleed, death effects, disease, mental, and poison. Thralls automatically fail all checks, and any check made against a thrall automatically succeeds. They can take actions only when commanded to by a grave spell or necromancer ability. A thrall is temporary and is destroyed after 1 minute if no other duration is listed.</p><p>You choose whether a thrall is Small or Medium when you create it, and you must create it in an unoccupied space or the spell or ability that created the thrall fails. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p><p>A thrall has a Speed of 15 feet unless otherwise noted. You can use the Command a Thrall action (see below) as long as you have at least one thrall. When you Command a Thrall to @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, it makes a melee unarmed Strike using your spell attack modifier for its attack roll. This Strike uses and counts toward your multiple attack penalty. The Strike deals 1d6 bludgeoning, piercing, or slashing damage. At 5th level and every 4 levels thereafter, the damage increases by 1d6.</p><hr><p><span>Your spirit thralls, while still being tied to the physical world, have an incorporeal essence. Whenever one of your spirit thralls Strikes, you can choose for that damage to be spirit or void damage instead of physical damage.</span></p><hr><p><strong>Command a Thrall</strong> <span class=\"action-glyph\">1</span> (concentrate, necromancer, thrall) You make one of your thralls @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Crawl}, @UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{Drop Prone}, @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape}, @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interact}, @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Stand}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Stride}, or @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}. A thrall can take only simple Interact actions, not ones that require skill checks or complicated movements. However, they can make checks to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape} using your spell attack modifier. Escaping this way uses and counts toward your multiple attack penalty.</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": "party"
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 0
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 0
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 0,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 0,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 0,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "mindless",
+        "undead"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "img": "icons/magic/death/undead-ghost-scream-teal.webp",
+  "items": [
+    {
+      "type": "melee",
+      "name": "Strike",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "DamageDice",
+            "selector": "strike-damage",
+            "diceNumber": "@item.flags.system.rulesSelections.thrallScaling",
+            "dieSize": "d6",
+            "predicate": [
+              "thrall-scaling"
+            ],
+            "label": "Thrall Level Scaling"
+          },
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "thrall-scaling",
+            "label": "Higher Level Strike Damage",
+            "toggleable": true,
+            "value": false,
+            "suboptions": [
+              {
+                "label": "Levels 5-8",
+                "value": "1"
+              },
+              {
+                "label": "Levels 9-12",
+                "value": "2"
+              },
+              {
+                "label": "Levels 13-16",
+                "value": "3"
+              },
+              {
+                "label": "Levels 17-20",
+                "value": "4"
+              }
+            ],
+            "selection": "1"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "unarmed",
+            "versatile-p",
+            "versatile-s"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "0FWqwiWhnBVpNSAT": {
+            "damage": "1d6",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "_id": "GgqONXUWZ8YqdX4H",
+      "img": "icons/magic/death/hand-undead-skeleton-fire-green.webp",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1798878525506,
+        "modifiedTime": 1798878525506,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "melee",
+      "name": "Strike (Void)",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "unarmed"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "0FWqwiWhnBVpNSAT": {
+            "damage": "1d6",
+            "damageType": "void",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1798878525506,
+        "modifiedTime": 1798878525506,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "mET5mMNYSdwOX0Aj"
+    },
+    {
+      "type": "melee",
+      "name": "Strike (Spirit)",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "unarmed"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "0FWqwiWhnBVpNSAT": {
+            "damage": "1d6",
+            "damageType": "spirit",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "pf2e",
+        "systemVersion": "8.7.2",
+        "createdTime": 1798878525506,
+        "modifiedTime": 1798878525506,
+        "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "KuOGTBRlcBFtx0cU"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "createdTime": 1798878525506,
+    "modifiedTime": 1798878525506,
+    "lastModifiedBy": "2wvA6k6rfMJmdHVU",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.4oKT3NNjv8B8KUiI",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "zonza",
+      "uuid": "Actor.4oKT3NNjv8B8KUiI",
+      "coreVersion": "14.371",
+      "systemId": "pf2e",
+      "systemVersion": "8.7.2"
+    }
+  }
+}

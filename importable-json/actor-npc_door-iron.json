@@ -221,7 +221,7 @@
   },
   "img": "icons/equipment/shield/Scutum-steel-worn.webp",
   "items": [],
-  "folder": "M99AwNHKkJ2sT5bo",
+  "folder": null,
   "flags": {
     "pf2e": {}
   },
@@ -229,8 +229,8 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910915626,
-    "modifiedTime": 1797910915626,
+    "createdTime": 1798878527369,
+    "modifiedTime": 1798878527369,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.ec9dQF5Pj6tQUirj",
     "duplicateSource": null,

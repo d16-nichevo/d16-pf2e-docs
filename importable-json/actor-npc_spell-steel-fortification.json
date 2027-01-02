@@ -1,5 +1,5 @@
 {
-  "folder": "dqTSHf3JSxOLmG54",
+  "folder": null,
   "name": "Steel Fortification",
   "type": "npc",
   "ownership": {
@@ -274,8 +274,8 @@
         "systemId": "pf2e",
         "systemVersion": "8.7.2",
         "lastModifiedBy": "2wvA6k6rfMJmdHVU",
-        "createdTime": 1797910545809,
-        "modifiedTime": 1797910545809,
+        "createdTime": 1798878522102,
+        "modifiedTime": 1798878522102,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -290,8 +290,8 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910545809,
-    "modifiedTime": 1797910545809,
+    "createdTime": 1798878522102,
+    "modifiedTime": 1798878522102,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.ep2sUZQnWHajhEZ1",
     "duplicateSource": null,

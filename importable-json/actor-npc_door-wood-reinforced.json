@@ -221,7 +221,7 @@
   },
   "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
   "items": [],
-  "folder": "M99AwNHKkJ2sT5bo",
+  "folder": null,
   "flags": {
     "pf2e": {}
   },
@@ -229,8 +229,8 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910917609,
-    "modifiedTime": 1797910917609,
+    "createdTime": 1798878527365,
+    "modifiedTime": 1798878527365,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
     "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.D03oekstUFc0CKrL",
     "duplicateSource": null,

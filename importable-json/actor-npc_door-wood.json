@@ -14,12 +14,12 @@
     },
     "height": 1,
     "width": 1,
-    "name": "Stone Door",
+    "name": "Wood Door",
     "actorLink": false,
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "icons/commodities/stone/paver-tile-purple.webp",
+      "src": "icons/commodities/wood/bark-brown-red.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",
@@ -96,7 +96,7 @@
     "movementAction": null,
     "depth": 1
   },
-  "name": "Door (Stone)",
+  "name": "Door (Wood)",
   "type": "npc",
   "ownership": {
     "default": 0
@@ -105,9 +105,9 @@
   "system": {
     "attributes": {
       "hp": {
-        "value": 56,
+        "value": 40,
         "temp": 0,
-        "max": 56,
+        "max": 40,
         "details": ""
       },
       "ac": {
@@ -134,7 +134,7 @@
       ],
       "resistances": [],
       "hardness": {
-        "value": 14
+        "value": 10
       }
     },
     "initiative": {
@@ -149,7 +149,7 @@
         "value": -1
       },
       "blurb": "",
-      "publicNotes": "<p>Complete rules for doors are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2795\">here</a>.</p><table><thead><tr><th><p><span style=\"font-size:80%\"><strong>Situation</strong></span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Force Open}</span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Pick a Lock}</span></p></th></tr></thead><tbody><tr><td><p><span style=\"font-size:80%\">Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:15]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">Exceptionally Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.PBlxTrEyr3qXFBqq]{Lock (Poor)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">2 x @Check[type:thievery|dc:15]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.JZXCTwoIWoGKjMX6]{Lock (Simple)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:25]</span></p></td><td><p><span style=\"font-size:80%\">3 x @Check[type:thievery|dc:20]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.q2TYVAMaK6UfenbV]{Lock (Average)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:30]</span></p></td><td><p><span style=\"font-size:80%\">4 x @Check[type:thievery|dc:25]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.byKAxLyN7AXySmw7]{Lock (Good)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:35]</span></p></td><td><p><span style=\"font-size:80%\">5 x @Check[type:thievery|dc:30]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.8xWA0demi2yQsl3C]{Lock (Superior)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:45]</span></p></td><td><p><span style=\"font-size:80%\">6 x @Check[type:thievery|dc:40]</span></p></td></tr></tbody></table>",
+      "publicNotes": "<p>Complete rules for doors are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2795\">here</a>.</p><table><thead><tr><th><p><span style=\"font-size:80%\"><strong>Situation</strong></span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Force Open}</span></p></th><th><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Pick a Lock}</span></p></th></tr></thead><tbody><tr><td><p><span style=\"font-size:80%\">Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:15]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">Exceptionally Stuck (Unlocked)</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">n / a</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.PBlxTrEyr3qXFBqq]{Lock (Poor)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:20]</span></p></td><td><p><span style=\"font-size:80%\">2 x @Check[type:thievery|dc:15]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.JZXCTwoIWoGKjMX6]{Lock (Simple)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:25]</span></p></td><td><p><span style=\"font-size:80%\">3 x @Check[type:thievery|dc:20|showDC:all]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.q2TYVAMaK6UfenbV]{Lock (Average)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:30]</span></p></td><td><p><span style=\"font-size:80%\">4 x @Check[type:thievery|dc:25]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.byKAxLyN7AXySmw7]{Lock (Good)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:35]</span></p></td><td><p><span style=\"font-size:80%\">5 x @Check[type:thievery|dc:30]</span></p></td></tr><tr><td><p><span style=\"font-size:80%\">@UUID[Compendium.pf2e.equipment-srd.Item.8xWA0demi2yQsl3C]{Lock (Superior)}</span></p></td><td><p><span style=\"font-size:80%\">@Check[type:athletics|dc:45]</span></p></td><td><p><span style=\"font-size:80%\">6 x @Check[type:thievery|dc:40]</span></p></td></tr></tbody></table>",
       "privateNotes": "",
       "publication": {
         "title": "",
@@ -219,9 +219,9 @@
       }
     }
   },
-  "img": "icons/commodities/stone/paver-tile-purple.webp",
+  "img": "icons/commodities/wood/bark-brown-red.webp",
   "items": [],
-  "folder": "M99AwNHKkJ2sT5bo",
+  "folder": null,
   "flags": {
     "pf2e": {}
   },
@@ -229,14 +229,14 @@
     "coreVersion": "14.371",
     "systemId": "pf2e",
     "systemVersion": "8.7.2",
-    "createdTime": 1797910919175,
-    "modifiedTime": 1797910919175,
+    "createdTime": 1798878527366,
+    "modifiedTime": 1798878527366,
     "lastModifiedBy": "2wvA6k6rfMJmdHVU",
-    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.tWSLGWSriY7hYXRZ",
+    "compendiumSource": "Compendium.d16-pf2e-module.d16-pf2e-actors.Actor.MsIy5HlmUhIPcyVf",
     "duplicateSource": null,
     "exportSource": {
       "worldId": "zonza",
-      "uuid": "Actor.tWSLGWSriY7hYXRZ",
+      "uuid": "Actor.MsIy5HlmUhIPcyVf",
       "coreVersion": "14.371",
       "systemId": "pf2e",
       "systemVersion": "8.7.2"
